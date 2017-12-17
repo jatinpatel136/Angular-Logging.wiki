@@ -1,0 +1,7 @@
+Angular Logging is error logging application. This application currently demonstrates how to log the error in console and local storage.
+
+While logging the error in console application shows us how to log the error with different types like Info, Debug, Fatal, Warn, Error.
+
+This application also gives the basic understanding of logging the error to local storage.
+
+Development for Api error logging is in progress.
